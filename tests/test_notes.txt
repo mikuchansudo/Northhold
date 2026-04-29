@@ -1,0 +1,4 @@
+Future tests:
+- race conditions
+- queue overflow
+- worker shutdown

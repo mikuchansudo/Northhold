@@ -1,0 +1,1 @@
+Uses a shared queue, mutex locking, and worker threads to process tasks.
